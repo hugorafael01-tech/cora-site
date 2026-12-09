@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-**Cora · Versão 1.3 · 17/09/2026 · após revisão jurídica**
+**Cora · Versão 1.4 · 09/12/2026**
 
 Prezado usuário,
 
@@ -16,7 +16,7 @@ Controladora: 66.701.743 HUGO RAFAEL PEREIRA ELETERIO (nome fantasia Cora), CNPJ
 
 Encarregado pelo tratamento de dados (LGPD, art. 41): a Cora, pelo e-mail privacidade@acora.com.br.
 
-Esta Política se aplica ao portal app.acora.com.br, ao site acora.com.br, ao WhatsApp da Cora e a toda a relação de assinatura. Ela complementa os Termos de Uso.
+Esta Política se aplica ao portal app.acora.com.br, ao site acora.com.br, ao WhatsApp da Cora e a toda a relação com a Cora: assinatura, compra avulsa e presentes enviados pela Cora. Ela complementa os Termos de Uso.
 
 ## 2. Quais dados a gente coleta
 
@@ -30,6 +30,10 @@ Esta Política se aplica ao portal app.acora.com.br, ao site acora.com.br, ao Wh
 | Referência ao meio de pagamento (token e últimos 4 dígitos do cartão) | se você pagar com cartão | permitir a cobrança recorrente sem armazenar o número do cartão |
 | Histórico de conversas pelo WhatsApp e contatos por e-mail | quando você fala com a Cora | atender, registrar pedidos e combinados |
 | Dados técnicos de acesso ao Portal | ao usar o Portal | segurança e obrigação legal (Marco Civil, art. 15) |
+| Nome, CPF, e-mail, WhatsApp e endereço de quem compra sem assinar | no cadastro de cliente avulso ou no pedido feito pelo WhatsApp | identificar você, produzir, entregar, cobrar e comunicar sobre o pedido |
+| Nome e, quando informados, WhatsApp e endereço de quem recebe um presente da Cora | quando a Cora envia um presente | entregar o presente e fazer um contato pessoal depois dele |
+
+**Se você recebeu um presente da Cora.** Às vezes a Cora manda um pão de presente para alguém que ainda não é cliente. Para entregar e para conversar com você depois, a Cora guarda o seu nome e, quando tem, o seu WhatsApp e o endereço da entrega. Esses dados podem ter vindo de você, de quem indicou você ou do contato pessoal de quem faz a Cora. Depois do presente, a Cora pode falar com você uma vez, em mensagem pessoal, para saber o que achou e apresentar a assinatura. Você não entra em nenhum envio automático sem pedir. Se preferir não ser procurado, basta responder à mensagem ou escrever para privacidade@acora.com.br, e a Cora apaga o seu contato.
 
 **O que a Cora não coleta:** o número completo, validade e código de segurança do seu cartão. Esses dados são informados diretamente ao Asaas, na página de pagamento dele, e ficam armazenados apenas lá. A Cora pode guardar um token — uma referência ao cartão que não permite reconstituir o número — para manter a cobrança recorrente.
 
@@ -52,6 +56,9 @@ O Portal usa armazenamento local do navegador para manter você conectado. O sit
 | Manter lista de espera para áreas ainda não atendidas | consentimento (inc. I) |
 | Tratar alergia ou restrição alimentar compartilhada por você | consentimento específico (art. 11, inc. I) |
 | Medir visitas ao site e ao Portal de forma agregada | legítimo interesse (inc. IX) |
+| Venda avulsa: produzir, entregar, cobrar e atender | execução de contrato (inc. V) |
+| Avisar clientes avulsos de que a venda da semana está aberta | legítimo interesse (inc. IX) |
+| Entregar um presente da Cora e fazer um contato pessoal depois dele | legítimo interesse (inc. IX) |
 
 Todos os dados coletados são utilizados exclusivamente para a prestação dos serviços e fornecimento dos produtos. A Cora não atua no ramo de venda de dados pessoais e não usa seus dados para publicidade de terceiros.
 
@@ -90,6 +97,8 @@ A Cora também pode compartilhar dados quando exigido por lei, ordem judicial ou
 | Conversas de WhatsApp e e-mail | pelo mesmo prazo do cadastro |
 | Token do meio de pagamento | até o cancelamento da assinatura ou troca do meio de pagamento |
 | Lista de espera | até a área ser atendida ou até você pedir a exclusão |
+| Dados de cliente avulso | enquanto houver conta e por 12 meses depois do último pedido |
+| Contato de quem recebeu um presente e não comprou nem assinou | 12 meses depois do presente, ou antes, se você pedir |
 
 Terminados os prazos, os dados são apagados ou anonimizados.
 
@@ -118,6 +127,7 @@ Como fazer, na prática:
 | Apagar uma alergia ou restrição que você compartilhou | pedido pelo WhatsApp |
 | Receber uma cópia de todos os seus dados | pedido ao Encarregado, por e-mail |
 | Apagar seus dados após o cancelamento | pedido ao Encarregado, por e-mail |
+| Não ser mais procurado depois de um presente, ou apagar o seu contato | resposta à mensagem, WhatsApp da Cora ou e-mail do Encarregado |
 
 **Direito de exclusão e retirada do consentimento.** Os dados relacionados a você que tivermos coletado poderão ser excluídos de nossos servidores se você assim solicitar (art. 7º, inciso X, do Marco Civil da Internet), a não ser que exista outra razão para a sua manutenção (por exemplo, eventual obrigação legal ou ordem judicial). Porém, nos casos de solicitação de exclusão de dados ou revogação de consentimento, talvez não possamos fornecer determinados serviços.
 
